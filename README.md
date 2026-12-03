@@ -1,4 +1,4 @@
-<img width="1919" height="1005" alt="688856657-12417201-7df4-4764-b573-ba9c39077032" src="https://github.com/user-attachments/assets/09ebb53d-ee92-4cd5-b6c4-dfc07a0d03df" /># EXPERIMENT--01-ALP-FOR-8086
+# EXPERIMENT--01-ALP-FOR-8086
 ### Name : VIMALRAJ B
 ### Register Number : 212224230304
 ### Date of experiment : 03.12.2026
